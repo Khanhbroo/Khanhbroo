@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="165" viewBox="0 0 320 165" fill="none">
+  <defs>
+    <linearGradient id="ringGL" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', Consolas, Menlo, monospace; }
+      .sans { font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif; }
+    </style>
+  </defs>
+  <rect width="320" height="165" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="20" y="28" class="mono" font-size="11" font-weight="700" fill="#2563EB" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
+
+  <circle cx="82" cy="96" r="42" stroke="#E2E8F0" stroke-width="6"/>
+  <circle cx="82" cy="96" r="42" stroke="url(#ringGL)" stroke-width="6" stroke-linecap="round" stroke-dasharray="198 66" transform="rotate(-90 82 96)">
+    <animateTransform attributeName="transform" type="rotate" from="-90 82 96" to="270 82 96" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <text x="82" y="102" text-anchor="middle" class="mono" font-size="18" font-weight="800" fill="#0F172A">2,940+</text>
+
+  <text x="148" y="76" class="sans" font-size="14" font-weight="700" fill="#0F172A">Active Builder</text>
+  <text x="148" y="98" class="mono" font-size="11.5" font-weight="600" fill="#0D9488">Mar 2023 – Present</text>
+  <rect x="148" y="114" width="144" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="148" y="114" width="118" height="6" rx="3" fill="url(#ringGL)">
+    <animate attributeName="width" values="92;134;92" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="148" y="138" class="mono" font-size="10.5" fill="#64748B">Public &amp; Private Commits</text>
+</svg>

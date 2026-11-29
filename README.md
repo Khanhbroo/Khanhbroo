@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:6366f1&height=180&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Khanh&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Khanh Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:6366f1&height=175&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Khanh&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Khanh Header Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -18,48 +18,40 @@
 
 ---
 
+### 🧠 About Me & Capabilities
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+    <img src="./assets/about-dark.svg" alt="About Me and What I Do" width="100%" />
+  </picture>
+</p>
+
+---
+
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Khanhbroo&theme=tokyonight&hide_border=true&background=0d1117&ring=82aaff&fire=f78c6c&currStreakLabel=6ef2d0" height="165" alt="GitHub Contributions & Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khanhbroo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=82aaff&text_color=d6deeb&langs_count=8" height="165" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg" />
+    <img src="./assets/contributions-dark.svg" height="165" alt="Total Contributions" />
+  </picture>
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khanhbroo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=82aaff&text_color=d6deeb&langs_count=8" height="165" alt="Most Used Languages" />
 </p>
 
 ---
 
-### 🛠 Languages and Tools
+### ⚡ Tech Stack & Ecosystem
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,sass,html,css,nodejs,express,nestjs,mongodb,postgres,mysql,redis,vite,redux,git,linux,docker,firebase,unity,cs,cpp,python&perline=9" alt="Tech Stack" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://shopify.dev" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Shopify_App_Dev-95BF47?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify App Development" />
-  </a>
-  <a href="https://shopify.dev/docs/apps/online-store/theme-app-extensions" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Theme_App_Extensions-008060?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify Theme App Extensions" />
-  </a>
-  <a href="https://polaris.shopify.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Polaris_Design_System-5C6AC4?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify Polaris" />
-  </a>
-</p>
-
----
-
-### 👋 About Me
-I'm a **Fullstack Engineer** passionate about architecting scalable web applications, modern e-commerce solutions, and high-performance user experiences. I specialize in the **React & Next.js** ecosystem on the frontend, combined with **Node.js, Express, TypeScript, and modern databases (MongoDB, PostgreSQL, Redis)** on the backend.
-
-Experienced in developing production SaaS applications and Shopify ecosystem apps — engineering theme app extensions, high-throughput REST APIs, automated SEO & schema architectures, and responsive design systems.
-
-### 🚀 What I Do
-💡 **Fullstack Web Engineering** – Building scalable, end-to-end web applications with React, Next.js & TypeScript  
-⚡ **High-Performance Frontend** – Component-driven architecture, smooth interaction physics (GSAP / Framer Motion), and Core Web Vitals optimization  
-🔗 **Backend & API Systems** – Node.js, Nest.js, Express, RESTful APIs, distributed caching (Redis), and secure authentication  
-🛍️ **E-Commerce & SaaS Engineering** – Production Shopify app development, Theme App Extensions, Liquid, and payment gateway integrations  
-🤖 **AI Developer Tooling** – Customizing AI agent workflows, skill ecosystems, and desktop developer experiences  
+| Layer | Technologies & Tools |
+| :--- | :--- |
+| **🎨 Frontend & Motion** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,sass,vite,redux,html,css" height="32" alt="Frontend" /> |
+| **⚙️ Backend & Databases** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql,redis,firebase" height="32" alt="Backend & DB" /> |
+| **☁️ Systems, Game & DevOps** | <img src="https://skillicons.dev/icons?i=git,docker,linux,python,cs,cpp,unity" height="32" alt="Systems & DevOps" /> |
+| **🛍️ Shopify & E-Commerce** | ![Shopify App Dev](https://img.shields.io/badge/Shopify_App_Dev-95BF47?style=for-the-badge&logo=shopify&logoColor=white) ![Theme App Extensions](https://img.shields.io/badge/Theme_App_Extensions-008060?style=for-the-badge&logo=shopify&logoColor=white) ![Polaris](https://img.shields.io/badge/Polaris_Design_System-5C6AC4?style=for-the-badge&logo=shopify&logoColor=white) |
 
 ---
 
@@ -80,10 +72,6 @@ Experienced in developing production SaaS applications and Shopify ecosystem app
 | [**nextjs-portfolio**](https://github.com/Khanhbroo/nextjs-portfolio) | Cosmic developer portfolio featuring solar orbital physics, infinite kinetic marquee & Bento Grid. | `Next.js 14` `Framer Motion` `TypeScript` `Tailwind` |
 
 ---
-
-### 🤝 Looking for Collaboration
-I’m open to **Frontend, Fullstack, and product-focused engineering roles**.  
-If you’re building something exciting — let's connect!
 
 <p align="center">
   <picture>
