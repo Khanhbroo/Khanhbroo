@@ -9,7 +9,11 @@
 </p>
 
 <p align="center">
-  <img src="./assets/neofetch.svg" alt="khanhbroo@github neofetch" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg" />
+    <img src="./assets/dark.svg" alt="Khanhbroo Premium Developer Hero" width="100%" />
+  </picture>
 </p>
 
 ---
