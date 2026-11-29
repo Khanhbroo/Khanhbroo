@@ -4,15 +4,15 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=82AAFF&center=true&vCenter=true&width=720&lines=Solution+Architect+%7C+Fullstack+%26+Backend+Engineer;Designing+Resilient+APIs%2C+Caching+%26+Scalable+SaaS+Systems;Problem-Solving+Driven+%7C+Node.js+%C2%B7+TypeScript+%C2%B7+Shopify+Apps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=82AAFF&center=true&vCenter=true&width=720&lines=Fullstack+Engineer+%C2%B7+Solution+Architect;Designing+Scalable+APIs+%26+Reliable+Data+Systems;Responsive+Interfaces+From+Concept+to+Production" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg" />
-    <img src="./assets/dark.svg" alt="Khanhbroo Solution Architect Hero" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg?v=3" />
+    <img src="./assets/dark.svg?v=3" alt="Khanhbroo Fullstack Engineer and Solution Architect Hero" width="100%" />
   </picture>
 </p>
 
@@ -39,7 +39,6 @@
 | **⚙️ Backend & Databases** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql,redis,firebase" height="32" alt="Backend & DB" /> |
 | **🎨 Frontend & State** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,sass,vite,redux,html,css" height="32" alt="Frontend" /> |
 | **☁️ Systems, Infra & DevOps** | <img src="https://skillicons.dev/icons?i=git,docker,linux,python,cs,cpp,unity" height="32" alt="Systems & DevOps" /> |
-| **🛍️ Shopify & SaaS** | ![Shopify App Dev](https://img.shields.io/badge/Shopify_App_Dev-95BF47?style=for-the-badge&logo=shopify&logoColor=white) ![Theme App Extensions](https://img.shields.io/badge/Theme_App_Extensions-008060?style=for-the-badge&logo=shopify&logoColor=white) ![Polaris](https://img.shields.io/badge/Polaris_Design_System-5C6AC4?style=for-the-badge&logo=shopify&logoColor=white) |
 
 ---
 
