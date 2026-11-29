@@ -21,12 +21,8 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Khanhbroo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=82aaff&icon_color=6ef2d0&text_color=d6deeb&count_private=true" height="165" alt="Khanhbroo GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Khanhbroo&theme=tokyonight&hide_border=true&background=0d1117&ring=82aaff&fire=f78c6c&currStreakLabel=6ef2d0" height="165" alt="GitHub Contributions & Streak" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khanhbroo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=82aaff&text_color=d6deeb&langs_count=8" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Khanhbroo&theme=tokyonight&hide_border=true&background=0d1117&stroke=263046&ring=82aaff&fire=f78c6c&currStreakLabel=6ef2d0" alt="GitHub Streak" />
 </p>
 
 ---
