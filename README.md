@@ -18,18 +18,6 @@
 
 ---
 
-### 🧠 About Me & Solution Architecture Focus
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
-    <img src="./assets/about-dark.svg" alt="About Me and Solution Architecture Focus" width="100%" />
-  </picture>
-</p>
-
----
-
 ### 📊 GitHub Analytics
 
 <p align="center">
