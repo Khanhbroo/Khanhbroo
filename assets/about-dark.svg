@@ -4,11 +4,6 @@
       <stop offset="0%" stop-color="#090D18"/>
       <stop offset="100%" stop-color="#10182B"/>
     </linearGradient>
-    <linearGradient id="barG" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6EF2D0"/>
-      <stop offset="50%" stop-color="#82AAFF"/>
-      <stop offset="100%" stop-color="#C792EA"/>
-    </linearGradient>
     <style>
       .sans { font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif; }
       .mono { font-family: 'JetBrains Mono', Consolas, Menlo, monospace; }
@@ -19,68 +14,52 @@
 
   <!-- LEFT: ABOUT ME -->
   <rect x="24" y="24" width="460" height="342" rx="14" fill="#0D1322" stroke="#1E293B" stroke-width="1"/>
-  <text x="46" y="54" class="mono" font-size="12" font-weight="700" fill="#6EF2D0" letter-spacing="1.4">ABOUT.ME</text>
+  <text x="46" y="54" class="mono" font-size="12" font-weight="700" fill="#6EF2D0" letter-spacing="1.4">ABOUT.ME // MINDSET</text>
   <line x1="46" y1="68" x2="462" y2="68" stroke="#1E293B"/>
 
-  <text x="46" y="102" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">Fullstack &amp; Product Engineer</text>
-  <text x="46" y="132" class="sans" font-size="13.5" fill="#94A3B8">Passionate about architecting scalable web apps,</text>
-  <text x="46" y="154" class="sans" font-size="13.5" fill="#94A3B8">modern e-commerce platforms, and 60fps UI</text>
-  <text x="46" y="176" class="sans" font-size="13.5" fill="#94A3B8">experiences with React, Next.js, TypeScript &amp; Node.</text>
+  <text x="46" y="102" class="sans" font-size="20.5" font-weight="800" fill="#FFFFFF">Solution Architect &amp; Backend Dev</text>
+  <text x="46" y="132" class="sans" font-size="13.5" fill="#94A3B8">I approach engineering from a problem-solving and</text>
+  <text x="46" y="154" class="sans" font-size="13.5" fill="#94A3B8">system-design perspective — turning complex</text>
+  <text x="46" y="176" class="sans" font-size="13.5" fill="#94A3B8">business workflows into reliable, scalable systems.</text>
 
-  <text x="46" y="212" class="sans" font-size="13.5" fill="#94A3B8">Experienced in production SaaS &amp; Shopify apps:</text>
-  <text x="46" y="234" class="sans" font-size="13.5" fill="#94A3B8">Theme App Extensions, high-throughput APIs,</text>
-  <text x="46" y="256" class="sans" font-size="13.5" fill="#94A3B8">SEO &amp; schema engines, and AI agent workflows.</text>
+  <text x="46" y="212" class="sans" font-size="13.5" fill="#94A3B8">Focused on backend resilience (Node.js, NestJS,</text>
+  <text x="46" y="234" class="sans" font-size="13.5" fill="#94A3B8">Redis caching, hybrid JWT/Session auth, async</text>
+  <text x="46" y="256" class="sans" font-size="13.5" fill="#94A3B8">pipelines) alongside production SaaS &amp; Shopify apps.</text>
 
-  <!-- Animated Status Bar -->
   <rect x="46" y="288" width="416" height="54" rx="10" fill="#0A101E" stroke="#24324D"/>
   <circle cx="66" cy="315" r="5" fill="#6EF2D0">
     <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <text x="82" y="311" class="mono" font-size="12" font-weight="600" fill="#D6DEEB">Open for Collaboration &amp; Roles</text>
-  <text x="82" y="329" class="mono" font-size="11" fill="#82AAFF">Frontend · Fullstack · Product Engineering</text>
+  <text x="82" y="311" class="mono" font-size="12" font-weight="600" fill="#D6DEEB">Open for Engineering &amp; Architecture Roles</text>
+  <text x="82" y="329" class="mono" font-size="11" fill="#82AAFF">Backend · Fullstack · Solution Architect</text>
 
   <!-- RIGHT: WHAT I DO -->
   <rect x="504" y="24" width="652" height="342" rx="14" fill="#0D1322" stroke="#1E293B" stroke-width="1"/>
-  <text x="526" y="54" class="mono" font-size="12" font-weight="700" fill="#82AAFF" letter-spacing="1.4">WHAT.I.DO // CAPABILITIES</text>
+  <text x="526" y="54" class="mono" font-size="12" font-weight="700" fill="#82AAFF" letter-spacing="1.4">SOLUTION.ARCHITECTURE // CORE FOCUS</text>
   <line x1="526" y1="68" x2="1134" y2="68" stroke="#1E293B"/>
 
-  <!-- Capability 1 -->
   <rect x="526" y="84" width="608" height="46" rx="9" fill="#111A2E" stroke="#1E2D4A"/>
-  <rect x="526" y="84" width="4" height="46" rx="2" fill="#6EF2D0">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="0s" repeatCount="indefinite"/>
-  </rect>
-  <text x="546" y="104" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">Fullstack Web Engineering</text>
-  <text x="546" y="121" class="sans" font-size="12" fill="#94A3B8">Scalable end-to-end applications with React 19, Next.js &amp; TypeScript</text>
+  <rect x="526" y="84" width="4" height="46" rx="2" fill="#6EF2D0"><animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="0s" repeatCount="indefinite"/></rect>
+  <text x="546" y="104" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">Solution Architecture &amp; System Design</text>
+  <text x="546" y="121" class="sans" font-size="12" fill="#94A3B8">Decomposing business bottlenecks into modular, maintainable end-to-end systems</text>
 
-  <!-- Capability 2 -->
   <rect x="526" y="139" width="608" height="46" rx="9" fill="#111A2E" stroke="#1E2D4A"/>
-  <rect x="526" y="139" width="4" height="46" rx="2" fill="#82AAFF">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="0.6s" repeatCount="indefinite"/>
-  </rect>
-  <text x="546" y="159" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">60fps Interactive Frontend</text>
-  <text x="546" y="176" class="sans" font-size="12" fill="#94A3B8">GSAP ScrollTrigger, Framer Motion physics, Tailwind &amp; Core Web Vitals</text>
+  <rect x="526" y="139" width="4" height="46" rx="2" fill="#82AAFF"><animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="0.6s" repeatCount="indefinite"/></rect>
+  <text x="546" y="159" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">Backend Engineering &amp; API Resilience</text>
+  <text x="546" y="176" class="sans" font-size="12" fill="#94A3B8">Node.js, NestJS &amp; Express APIs, rate limiting, hybrid JWT/Session auth &amp; RBAC</text>
 
-  <!-- Capability 3 -->
   <rect x="526" y="194" width="608" height="46" rx="9" fill="#111A2E" stroke="#1E2D4A"/>
-  <rect x="526" y="194" width="4" height="46" rx="2" fill="#C792EA">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="1.2s" repeatCount="indefinite"/>
-  </rect>
-  <text x="546" y="214" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">Backend, APIs &amp; Data Systems</text>
-  <text x="546" y="231" class="sans" font-size="12" fill="#94A3B8">Node.js, NestJS, Express, MongoDB, PostgreSQL, Redis caching &amp; Auth</text>
+  <rect x="526" y="194" width="4" height="46" rx="2" fill="#C792EA"><animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="1.2s" repeatCount="indefinite"/></rect>
+  <text x="546" y="214" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">Database Modeling, Caching &amp; Async Jobs</text>
+  <text x="546" y="231" class="sans" font-size="12" fill="#94A3B8">MongoDB, PostgreSQL indexing, Redis caching, non-blocking workers &amp; webhooks</text>
 
-  <!-- Capability 4 -->
   <rect x="526" y="249" width="608" height="46" rx="9" fill="#111A2E" stroke="#1E2D4A"/>
-  <rect x="526" y="249" width="4" height="46" rx="2" fill="#F78C6C">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="1.8s" repeatCount="indefinite"/>
-  </rect>
-  <text x="546" y="269" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">Shopify &amp; SaaS Ecosystem</text>
-  <text x="546" y="286" class="sans" font-size="12" fill="#94A3B8">Production Shopify Apps, Theme App Extensions, Polaris &amp; Liquid</text>
+  <rect x="526" y="249" width="4" height="46" rx="2" fill="#F78C6C"><animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="1.8s" repeatCount="indefinite"/></rect>
+  <text x="546" y="269" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">Production SaaS &amp; Shopify Ecosystem</text>
+  <text x="546" y="286" class="sans" font-size="12" fill="#94A3B8">Shopify Apps, billing &amp; retention flows, Theme Extensions &amp; SEO pipelines</text>
 
-  <!-- Capability 5 -->
   <rect x="526" y="304" width="608" height="46" rx="9" fill="#111A2E" stroke="#1E2D4A"/>
-  <rect x="526" y="304" width="4" height="46" rx="2" fill="#FFCB6B">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="2.4s" repeatCount="indefinite"/>
-  </rect>
-  <text x="546" y="324" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">AI Developer Tooling &amp; Workflows</text>
-  <text x="546" y="341" class="sans" font-size="12" fill="#94A3B8">Modular Agent Skills, TDD automation &amp; custom desktop engineering mods</text>
+  <rect x="526" y="304" width="4" height="46" rx="2" fill="#FFCB6B"><animate attributeName="opacity" values="0.5;1;0.5" dur="3s" begin="2.4s" repeatCount="indefinite"/></rect>
+  <text x="546" y="324" class="mono" font-size="13" font-weight="700" fill="#FFFFFF">Root-Cause Debugging &amp; Fullstack Delivery</text>
+  <text x="546" y="341" class="sans" font-size="12" fill="#94A3B8">Eliminating race conditions, I/O waterfalls &amp; shipping clean React/Next.js UIs</text>
 </svg>

@@ -68,9 +68,9 @@
   <rect x="44" y="372" width="380" height="128" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
   <text x="62" y="400" class="mono" font-size="12.5" fill="#64748B">$ whoami --verbose</text>
   <text x="62" y="426" class="mono" font-size="13" font-weight="600" fill="#0D9488">&gt; Khanh (Khanhbroo)</text>
-  <text x="62" y="448" class="mono" font-size="12.5" fill="#1E293B">&gt; Fullstack &amp; Shopify Architect</text>
-  <text x="62" y="470" class="mono" font-size="12.5" fill="#2563EB">&gt; Ship fast. Keep it clean.</text>
-  <rect x="272" y="458" width="8" height="14" rx="1" fill="#2563EB">
+  <text x="62" y="448" class="mono" font-size="12.5" fill="#1E293B">&gt; Solution Architect &amp; Backend</text>
+  <text x="62" y="470" class="mono" font-size="12.5" fill="#2563EB">&gt; Problem-first. Built to scale.</text>
+  <rect x="304" y="458" width="8" height="14" rx="1" fill="#2563EB">
     <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
   </rect>
 
@@ -89,11 +89,11 @@
 
   <!-- Name & Headline -->
   <text x="488" y="148" class="sans" font-size="36" font-weight="800" fill="#0F172A">Hi, I'm Khanh</text>
-  <text x="488" y="178" class="sans" font-size="16.5" font-weight="700" fill="url(#accentGradL)">Fullstack Engineer · Shopify App Architect · AI Workflows</text>
+  <text x="488" y="178" class="sans" font-size="16.5" font-weight="700" fill="url(#accentGradL)">Solution Architect · Fullstack &amp; Backend Engineer</text>
 
   <!-- Core Focus -->
-  <text x="488" y="216" class="sans" font-size="13.5" fill="#475569">Architecting scalable React / Next.js &amp; Node.js SaaS products, production</text>
-  <text x="488" y="236" class="sans" font-size="13.5" fill="#475569">Shopify Theme App Extensions, high-throughput APIs &amp; 60fps web experiences.</text>
+  <text x="488" y="216" class="sans" font-size="13.5" fill="#475569">Designing resilient backend architectures, high-throughput APIs, distributed</text>
+  <text x="488" y="236" class="sans" font-size="13.5" fill="#475569">caching &amp; end-to-end SaaS / Shopify solutions focused on real-world impact.</text>
 
   <!-- Selected Tech Stack -->
   <text x="488" y="276" class="mono" font-size="11.5" font-weight="700" fill="#EA580C" letter-spacing="1">CORE STACK</text>
@@ -117,19 +117,19 @@
   <text x="488" y="394" class="mono" font-size="11.5" font-weight="700" fill="#7C3AED" letter-spacing="1">SELECTED PROJECTS</text>
   <g transform="translate(488, 408)">
     <rect x="0" y="0" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
-    <text x="16" y="25" class="mono" font-size="13.5" font-weight="700" fill="#0D9488">custom-antigravity</text>
-    <text x="16" y="48" class="sans" font-size="12" fill="#475569">50 ASCII themes, JetBrains Mono &amp; smooth caret</text>
+    <text x="16" y="25" class="mono" font-size="13.5" font-weight="700" fill="#0D9488">macos-portfolio</text>
+    <text x="16" y="48" class="sans" font-size="12" fill="#475569">State-driven Web OS window &amp; process architecture</text>
 
     <rect x="330" y="0" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
-    <text x="346" y="25" class="mono" font-size="13.5" font-weight="700" fill="#2563EB">dev-superpowers</text>
-    <text x="346" y="48" class="sans" font-size="12" fill="#475569">Modular AI engineering skills, TDD &amp; UI/DB gates</text>
+    <text x="346" y="25" class="mono" font-size="13.5" font-weight="700" fill="#2563EB">FashionWekk</text>
+    <text x="346" y="48" class="sans" font-size="12" fill="#475569">Fullstack commerce with Cloudinary media pipeline</text>
 
     <rect x="0" y="80" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
-    <text x="16" y="105" class="mono" font-size="13.5" font-weight="700" fill="#EA580C">FashionWekk</text>
-    <text x="16" y="128" class="sans" font-size="12" fill="#475569">3D Cartoon Streetwear Atelier &amp; Cloudinary pipeline</text>
+    <text x="16" y="105" class="mono" font-size="13.5" font-weight="700" fill="#EA580C">mern_ecommerce_bunny</text>
+    <text x="16" y="128" class="sans" font-size="12" fill="#475569">Express API, Upstash Redis rate-limit &amp; PayPal SDK</text>
 
     <rect x="330" y="80" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
-    <text x="346" y="105" class="mono" font-size="13.5" font-weight="700" fill="#7C3AED">macos-portfolio</text>
-    <text x="346" y="128" class="sans" font-size="12" fill="#475569">Interactive macOS desktop OS built with React &amp; GSAP</text>
+    <text x="346" y="105" class="mono" font-size="13.5" font-weight="700" fill="#7C3AED">web3-campaign</text>
+    <text x="346" y="128" class="sans" font-size="12" fill="#475569">Decentralized Solidity smart contract architecture</text>
   </g>
 </svg>
