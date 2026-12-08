@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="626" viewBox="0 0 1180 626" fill="none">
   <defs>
-    <linearGradient id="bgLight" x1="0" y1="0" x2="1180" y2="610" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1180" y2="626" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F8FAFC"/>
       <stop offset="55%" stop-color="#F1F5F9"/>
       <stop offset="100%" stop-color="#EEF2FF"/>
@@ -23,12 +23,14 @@
       .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, Menlo, monospace; }
       .ascii { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 13px; font-weight: 700; fill: url(#asciiGradL); }
       .chip { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; font-weight: 600; fill: #1E293B; }
+      .tag { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; font-weight: 700; letter-spacing: 0.5px; }
+      .desc { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11.5px; fill: #475569; }
     </style>
   </defs>
 
   <!-- Outer Frame -->
-  <rect width="1180" height="610" rx="22" fill="url(#bgLight)" stroke="#CBD5E1" stroke-width="1.5"/>
-  <rect x="1" y="1" width="1178" height="608" rx="21" fill="url(#gridLight)" opacity="0.7"/>
+  <rect width="1180" height="626" rx="22" fill="url(#bgLight)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1178" height="624" rx="21" fill="url(#gridLight)" opacity="0.7"/>
 
   <!-- Top Terminal Chrome -->
   <rect x="1" y="1" width="1178" height="44" rx="21" fill="#FFFFFF"/>
@@ -36,20 +38,20 @@
   <circle cx="28" cy="23" r="6" fill="#FF5F56"/>
   <circle cx="48" cy="23" r="6" fill="#FFBD2E"/>
   <circle cx="68" cy="23" r="6" fill="#27C93F"/>
-  <text x="590" y="27" text-anchor="middle" class="mono" font-size="12.5" fill="#64748B">khanhbroo@antigravity — ~/profile/README.md</text>
+  <text x="590" y="27" text-anchor="middle" class="mono" font-size="12.5" fill="#475569">khanhbroo@dev — ~/profile/README.md</text>
   <rect x="1050" y="12" width="106" height="22" rx="11" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
   <circle cx="1065" cy="23" r="4" fill="#059669">
     <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
   </circle>
   <text x="1077" y="27" class="mono" font-size="11" font-weight="600" fill="#059669">ONLINE</text>
 
-  <!-- LEFT PANEL: VISUAL.MAP -->
-  <rect x="24" y="64" width="420" height="522" rx="16" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1.2"/>
-  <text x="44" y="92" class="mono" font-size="11.5" font-weight="700" fill="#0D9488" letter-spacing="1.5">01 // VISUAL.MAP</text>
+  <!-- LEFT PANEL -->
+  <rect x="24" y="64" width="420" height="538" rx="16" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="44" y="92" class="mono" font-size="11.5" font-weight="700" fill="#0D9488" letter-spacing="1.2">IDENTITY</text>
   <line x1="44" y1="104" x2="424" y2="104" stroke="#E2E8F0" stroke-width="1"/>
 
   <rect x="44" y="120" width="380" height="2" fill="#2563EB" opacity="0.18">
-    <animate attributeName="y" values="120;420;120" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="120;345;120" dur="6.5s" repeatCount="indefinite"/>
   </rect>
 
   <!-- Dot-Matrix & ASCII Identity -->
@@ -65,71 +67,92 @@
   <text x="92" y="336" class="ascii" xml:space="preserve">           '::++++++++::'           </text>
 
   <!-- Identity Tagline Box -->
-  <rect x="44" y="372" width="380" height="128" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-  <text x="62" y="400" class="mono" font-size="12.5" fill="#64748B">$ whoami --verbose</text>
-  <text x="62" y="426" class="mono" font-size="13" font-weight="600" fill="#0D9488">&gt; Khanh (Khanhbroo)</text>
-  <text x="62" y="448" class="mono" font-size="12.5" fill="#1E293B">&gt; Solution Architect &amp; Backend</text>
-  <text x="62" y="470" class="mono" font-size="12.5" fill="#2563EB">&gt; Problem-first. Built to scale.</text>
-  <rect x="304" y="458" width="8" height="14" rx="1" fill="#2563EB">
+  <rect x="44" y="370" width="380" height="132" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="62" y="398" class="mono" font-size="12" fill="#64748B">$ whoami --verbose</text>
+  <text x="62" y="424" class="mono" font-size="12.5" font-weight="600" fill="#0D9488">&gt; Khanh (Khanhbroo)</text>
+  <text x="62" y="446" class="mono" font-size="12" fill="#1E293B">&gt; Fullstack &amp; Solution Architect</text>
+  <text x="62" y="468" class="mono" font-size="12" fill="#2563EB">&gt; Concept to production. Built to scale.</text>
+  <rect x="356" y="456" width="7" height="14" rx="1" fill="#2563EB">
     <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Palette Bar -->
-  <text x="44" y="534" class="mono" font-size="11" fill="#64748B">THEME // DAYLIGHT-ASCII</text>
-  <rect x="44" y="548" width="36" height="12" rx="4" fill="#0D9488"/>
-  <rect x="88" y="548" width="36" height="12" rx="4" fill="#2563EB"/>
-  <rect x="132" y="548" width="36" height="12" rx="4" fill="#7C3AED"/>
-  <rect x="176" y="548" width="36" height="12" rx="4" fill="#EA580C"/>
-  <rect x="220" y="548" width="36" height="12" rx="4" fill="#CA8A04"/>
+  <!-- Engineering Pillars -->
+  <text x="44" y="534" class="mono" font-size="11" font-weight="700" fill="#475569" letter-spacing="1">ENGINEERING PILLARS</text>
+  <rect x="44" y="548" width="88" height="28" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <circle cx="60" cy="562" r="3.5" fill="#0D9488"/>
+  <text x="72" y="566" class="mono" font-size="11.5" font-weight="600" fill="#0F172A">APIs</text>
 
-  <!-- RIGHT PANEL: SYSTEM.INFO -->
-  <rect x="464" y="64" width="692" height="522" rx="16" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1" stroke-width="1.2"/>
-  <text x="488" y="92" class="mono" font-size="11.5" font-weight="700" fill="#2563EB" letter-spacing="1.5">02 // SYSTEM.INFO</text>
+  <rect x="140" y="548" width="88" height="28" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <circle cx="156" cy="562" r="3.5" fill="#2563EB"/>
+  <text x="168" y="566" class="mono" font-size="11.5" font-weight="600" fill="#0F172A">Data</text>
+
+  <rect x="236" y="548" width="84" height="28" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <circle cx="252" cy="562" r="3.5" fill="#7C3AED"/>
+  <text x="264" y="566" class="mono" font-size="11.5" font-weight="600" fill="#0F172A">Web UI</text>
+
+  <rect x="328" y="548" width="96" height="28" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <circle cx="344" cy="562" r="3.5" fill="#EA580C"/>
+  <text x="356" y="566" class="mono" font-size="11.5" font-weight="600" fill="#0F172A">Cloud</text>
+
+  <!-- RIGHT PANEL -->
+  <rect x="464" y="64" width="692" height="538" rx="16" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="488" y="92" class="mono" font-size="11.5" font-weight="700" fill="#2563EB" letter-spacing="1.2">ENGINEERING OVERVIEW</text>
   <line x1="488" y1="104" x2="1132" y2="104" stroke="#E2E8F0" stroke-width="1"/>
 
-  <!-- Name & Headline -->
-  <text x="488" y="148" class="sans" font-size="36" font-weight="800" fill="#0F172A">Hi, I'm Khanh</text>
-  <text x="488" y="178" class="sans" font-size="16.5" font-weight="700" fill="url(#accentGradL)">Fullstack Engineer · Solution Architect</text>
+  <!-- Headline & Focus -->
+  <text x="488" y="144" class="sans" font-size="30" font-weight="800" fill="#0F172A">Khanh (Khanhbroo)</text>
+  <text x="488" y="172" class="sans" font-size="16" font-weight="700" fill="url(#accentGradL)">Fullstack Engineer · Solution Architect</text>
 
-  <!-- Core Focus -->
-  <text x="488" y="216" class="sans" font-size="13.5" fill="#475569">Designing scalable APIs, reliable data systems, and responsive</text>
-  <text x="488" y="236" class="sans" font-size="13.5" fill="#475569">interfaces from concept to production.</text>
+  <text x="488" y="206" class="sans" font-size="13.5" fill="#334155">Building scalable backend APIs, reliable data systems, and responsive</text>
+  <text x="488" y="226" class="sans" font-size="13.5" fill="#334155">web interfaces — owning the full lifecycle from architecture to production.</text>
 
-  <!-- Selected Tech Stack -->
-  <text x="488" y="276" class="mono" font-size="11.5" font-weight="700" fill="#EA580C" letter-spacing="1">CORE STACK</text>
-  <g transform="translate(488, 288)">
-    <rect x="0" y="0" width="96" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="48" y="18" text-anchor="middle" class="chip">React 19</text>
-    <rect x="106" y="0" width="96" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="154" y="18" text-anchor="middle" class="chip">Next.js</text>
-    <rect x="212" y="0" width="112" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="268" y="18" text-anchor="middle" class="chip">TypeScript</text>
-    <rect x="334" y="0" width="96" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="382" y="18" text-anchor="middle" class="chip">Node.js</text>
-    <rect x="440" y="0" width="96" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="488" y="18" text-anchor="middle" class="chip">NestJS</text>
-    <rect x="546" y="0" width="98" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="595" y="18" text-anchor="middle" class="chip">Express</text>
+  <!-- Core Stack -->
+  <text x="488" y="262" class="mono" font-size="11.5" font-weight="700" fill="#EA580C" letter-spacing="1">CORE STACK</text>
+  <g transform="translate(488, 274)">
+    <rect x="0" y="0" width="110" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="55" y="18" text-anchor="middle" class="chip">TypeScript</text>
+    <rect x="120" y="0" width="96" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="168" y="18" text-anchor="middle" class="chip">Node.js</text>
+    <rect x="226" y="0" width="92" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="272" y="18" text-anchor="middle" class="chip">NestJS</text>
+    <rect x="328" y="0" width="98" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="377" y="18" text-anchor="middle" class="chip">Express</text>
+    <rect x="436" y="0" width="100" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="486" y="18" text-anchor="middle" class="chip">React 19</text>
+    <rect x="546" y="0" width="98" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="595" y="18" text-anchor="middle" class="chip">Next.js</text>
 
-    <rect x="0" y="38" width="108" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="54" y="56" text-anchor="middle" class="chip">Tailwind</text>
-    <rect x="118" y="38" width="84" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="160" y="56" text-anchor="middle" class="chip">GSAP</text>
-    <rect x="212" y="38" width="104" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="264" y="56" text-anchor="middle" class="chip">MongoDB</text>
-    <rect x="326" y="38" width="112" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="382" y="56" text-anchor="middle" class="chip">PostgreSQL</text>
-    <rect x="448" y="38" width="86" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="491" y="56" text-anchor="middle" class="chip">Redis</text>
-    <rect x="544" y="38" width="100" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="594" y="56" text-anchor="middle" class="chip">Docker</text>
+    <rect x="0" y="38" width="114" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="57" y="56" text-anchor="middle" class="chip">PostgreSQL</text>
+    <rect x="124" y="38" width="102" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="175" y="56" text-anchor="middle" class="chip">MongoDB</text>
+    <rect x="236" y="38" width="86" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="279" y="56" text-anchor="middle" class="chip">Redis</text>
+    <rect x="332" y="38" width="94" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="379" y="56" text-anchor="middle" class="chip">Docker</text>
+    <rect x="436" y="38" width="106" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="489" y="56" text-anchor="middle" class="chip">Tailwind</text>
+    <rect x="552" y="38" width="92" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/><text x="598" y="56" text-anchor="middle" class="chip">GSAP</text>
   </g>
 
   <!-- Selected Projects Cards -->
-  <text x="488" y="394" class="mono" font-size="11.5" font-weight="700" fill="#7C3AED" letter-spacing="1">SELECTED PROJECTS</text>
-  <g transform="translate(488, 408)">
-    <rect x="0" y="0" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
-    <text x="16" y="25" class="mono" font-size="13.5" font-weight="700" fill="#0D9488">macos-portfolio</text>
-    <text x="16" y="48" class="sans" font-size="12" fill="#475569">State-driven Web OS window &amp; process architecture</text>
+  <text x="488" y="378" class="mono" font-size="11.5" font-weight="700" fill="#7C3AED" letter-spacing="1">SELECTED PROJECTS</text>
+  <g transform="translate(488, 392)">
+    <rect x="0" y="0" width="314" height="84" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="16" y="25" class="mono" font-size="13" font-weight="700" fill="#0D9488">macos-portfolio</text>
+    <rect x="220" y="12" width="78" height="18" rx="5" fill="#CCFBF1" stroke="#99F6E4"/>
+    <text x="259" y="24" text-anchor="middle" class="tag" fill="#0F766E">DESKTOP UI</text>
+    <text x="16" y="48" class="desc">Interactive macOS-style web portfolio with</text>
+    <text x="16" y="66" class="desc">draggable windows, focus stack &amp; live Dock.</text>
 
-    <rect x="330" y="0" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
-    <text x="346" y="25" class="mono" font-size="13.5" font-weight="700" fill="#2563EB">FashionWekk</text>
-    <text x="346" y="48" class="sans" font-size="12" fill="#475569">Fullstack commerce with Cloudinary media pipeline</text>
+    <rect x="330" y="0" width="314" height="84" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="346" y="25" class="mono" font-size="13" font-weight="700" fill="#2563EB">FashionWekk</text>
+    <rect x="554" y="12" width="74" height="18" rx="5" fill="#DBEAFE" stroke="#BFDBFE"/>
+    <text x="591" y="24" text-anchor="middle" class="tag" fill="#1D4ED8">FULLSTACK</text>
+    <text x="346" y="48" class="desc">Streetwear e-commerce store with MongoDB</text>
+    <text x="346" y="66" class="desc">catalogs, Zustand &amp; Cloudinary media flow.</text>
 
-    <rect x="0" y="80" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
-    <text x="16" y="105" class="mono" font-size="13.5" font-weight="700" fill="#EA580C">mern_ecommerce_bunny</text>
-    <text x="16" y="128" class="sans" font-size="12" fill="#475569">Express API, Upstash Redis rate-limit &amp; PayPal SDK</text>
+    <rect x="0" y="98" width="314" height="84" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="16" y="123" class="mono" font-size="13" font-weight="700" fill="#EA580C">mern_ecommerce_bunny</text>
+    <rect x="218" y="110" width="80" height="18" rx="5" fill="#FFEDD5" stroke="#FED7AA"/>
+    <text x="258" y="122" text-anchor="middle" class="tag" fill="#C2410C">BACKEND API</text>
+    <text x="16" y="146" class="desc">Online shop backend using Express APIs,</text>
+    <text x="16" y="164" class="desc">Upstash Redis rate-limit &amp; PayPal checkout.</text>
 
-    <rect x="330" y="80" width="314" height="68" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
-    <text x="346" y="105" class="mono" font-size="13.5" font-weight="700" fill="#7C3AED">awkward</text>
-    <text x="346" y="128" class="sans" font-size="12" fill="#475569">Modular media preloading &amp; timeline architecture</text>
+    <rect x="330" y="98" width="314" height="84" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="346" y="123" class="mono" font-size="13" font-weight="700" fill="#7C3AED">awkward</text>
+    <rect x="548" y="110" width="80" height="18" rx="5" fill="#EDE9FE" stroke="#DDD6FE"/>
+    <text x="588" y="122" text-anchor="middle" class="tag" fill="#6D28D9">MOTION WEB</text>
+    <text x="346" y="146" class="desc">Interactive brand site built with React 19,</text>
+    <text x="346" y="164" class="desc">GSAP ScrollTrigger motion &amp; preloaded media.</text>
   </g>
 </svg>

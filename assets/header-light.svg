@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="200" viewBox="0 0 1180 200" fill="none">
+  <defs>
+    <linearGradient id="hdrBgL" x1="0" y1="0" x2="1180" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <radialGradient id="hdrGlowL" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#14B8A6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave1L" x1="0" y1="0" x2="1180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="wave2L" x1="0" y1="0" x2="1180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <clipPath id="hdrClipL">
+      <rect width="1180" height="200" rx="20"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hdrClipL)">
+    <rect width="1180" height="200" fill="url(#hdrBgL)"/>
+    <rect width="1180" height="200" fill="url(#hdrGlowL)"/>
+
+    <g opacity="0.12">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" dur="7s" repeatCount="indefinite"/>
+        <path d="M0,152 C196,134 394,170 590,152 C786,134 984,170 1180,152 C1376,134 1574,170 1770,152 C1966,134 2164,170 2360,152 L2360,215 L0,215 Z" fill="url(#wave2L)">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-1180 0" dur="18s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+
+    <g opacity="0.16">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,4;0,0" dur="6s" repeatCount="indefinite"/>
+        <path d="M0,164 C196,180 394,148 590,164 C786,180 984,148 1180,164 C1376,180 1574,148 1770,164 C1966,180 2164,148 2360,164 L2360,215 L0,215 Z" fill="url(#wave1L)">
+          <animateTransform attributeName="transform" type="translate" from="-1180 0" to="0 0" dur="13s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+
+    <g opacity="0.22">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-2;0,0" dur="5s" repeatCount="indefinite"/>
+        <path d="M0,176 C196,164 394,188 590,176 C786,164 984,188 1180,176 C1376,164 1574,188 1770,176 C1966,164 2164,188 2360,176 L2360,215 L0,215 Z" fill="url(#wave1L)">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-1180 0" dur="10s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+
+    <text x="590" y="50" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0D9488">Hello, I'm Khanh — Welcome to my engineering space</text>
+    <text x="590" y="92" text-anchor="middle" class="sans" font-size="31" font-weight="800" fill="#0F172A">Turning Complex Ideas Into Production Systems</text>
+    <text x="590" y="122" text-anchor="middle" class="sans" font-size="14.5" fill="#475569">Fullstack Engineer &amp; Solution Architect — scalable APIs, reliable data systems &amp; responsive web apps.</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1178.5" height="198.5" rx="20" stroke="#CBD5E1" stroke-width="1.5"/>
+</svg>
